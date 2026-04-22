@@ -1,32 +1,45 @@
-# Qt build files
-Makefile
-Makefile.Debug
-Makefile.Release
+# Qt/C++ build directories
+build/
+build-*/
+Debug/
+Release/
 debug/
 release/
-*.exe
-*.dll
+
+# Compiled object files
 *.o
 *.obj
+*.so
+*.dll
+*.exe
+*.a
+*.lib
+*.dylib
 
 # Qt generated files
 moc_*.cpp
 qrc_*.cpp
 ui_*.h
 *.moc
-*.qrc.depends
+*.qch
+*.qhc
 
-# Qt project user files
+# Qt Creator user files
+*.user
 *.pro.user
 *.pro.user.*
+*.autosave
 
-# IDE files
-.vscode/
-.idea/
+# Temporary files
+*.log
+*.tmp
+*.bak
 *.swp
-*.swo
 *~
-
-# OS files
-Thumbs.db
 .DS_Store
+Thumbs.db
+
+# Other build artifacts
+Makefile
+*.qmake.stash
+*.prl
