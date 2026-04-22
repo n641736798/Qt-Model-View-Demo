@@ -1,0 +1,32 @@
+# Qt build files
+Makefile
+Makefile.Debug
+Makefile.Release
+debug/
+release/
+*.exe
+*.dll
+*.o
+*.obj
+
+# Qt generated files
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.moc
+*.qrc.depends
+
+# Qt project user files
+*.pro.user
+*.pro.user.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
